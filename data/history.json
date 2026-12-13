@@ -3598,5 +3598,32 @@
     "latency_ms": 39.01,
     "success": true,
     "error": null
+  },
+  {
+    "target": "github-api",
+    "url": "https://api.github.com",
+    "timestamp": "2026-12-13T02:13:03.389759+00:00",
+    "status_code": 200,
+    "latency_ms": 217.96,
+    "success": true,
+    "error": null
+  },
+  {
+    "target": "open-meteo-weather-api",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current_weather=true",
+    "timestamp": "2026-12-13T02:13:03.489465+00:00",
+    "status_code": 200,
+    "latency_ms": 99.03,
+    "success": true,
+    "error": null
+  },
+  {
+    "target": "jsonplaceholder-api",
+    "url": "https://jsonplaceholder.typicode.com/posts/1",
+    "timestamp": "2026-12-13T02:13:03.576911+00:00",
+    "status_code": 200,
+    "latency_ms": 87.14,
+    "success": true,
+    "error": null
   }
 ]
